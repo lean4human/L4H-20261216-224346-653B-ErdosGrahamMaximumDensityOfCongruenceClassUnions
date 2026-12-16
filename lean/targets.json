@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224346-653B-ErdosGrahamMaximumDensityOfCongruenceClassUnions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c8ecd5bd828261fa3fea0bd3e2fed33cd660ce685b5561a737b204d06f235934",
+      "source": {
+        "revision": "5ccdcd58ad451f86b4e9e01186724ed2cbb5a401",
+        "path": "README.md",
+        "sha256": "5e2d70697f1b26ea14030abb2c1dac6e7f35d24e0bb6ce0ca451a1a95b43d6fc",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "ErGr80, Section 3 “Covering Congruences”, printed p. 28 (PDF p. 24), first sentence of the paragraph beginning “For a finite set of moduli”; Erdős Problems 278, main statement, first question",
+        "prior_credit": "Paul Erdős and Ronald L. Graham asked for the least uncovered density. Yoshiharu Onishi gave an exact solution using coordinate partitions and the clique inclusion–exclusion formula. The prime-factor specialization here uses the same recurrence."
+      },
+      "reading": {
+        "en": {
+          "statement": "What is the largest covered density obtainable by choosing one residue class for each of the prescribed moduli?\n\nThe following formula specifies a value from the moduli. Use every coordinate $(p,k)$ with $p$ prime, $p\\mid L$ and $0\\le k<v_p(L)$, where $v_p(L)$ is the exponent of $p$ in $L$. Start with the family $\\mathcal{R}=\\{\\varnothing\\}$ of sets of unordered pairs of indices. At coordinate $(p,k)$, let\n$$I_{p,k}=\\{i\\in I:p^{k+1}\\mid n_i\\}.$$\nFor every partition $\\Pi$ of $I_{p,k}$ into at most $p$ blocks, let $E(\\Pi)$ be the set of pairs of indices in different blocks of $\\Pi$. Replace $\\mathcal{R}$ by the family of all $H\\cup E(\\Pi)$ with $H$ in the current $\\mathcal{R}$ and $\\Pi$ ranging over those partitions. Carry out this update at every coordinate, in any order.\n\nFor the final family, set\n$$\nM=\\max_{H\\in\\mathcal{R}}\\ \n\\sum_{\\substack{\\varnothing\\ne S\\subseteq I\\\\\n                 \\forall\\{i,j\\}\\in H,\\ \\{i,j\\}\\not\\subseteq S}}\n \\frac{(-1)^{|S|+1}}{\\operatorname{lcm}_{i\\in S} n_i}.\n$$\nIs $M$ the exact maximum? The assertion is that $D_L(a)\\le M$ holds for every residue choice $a$, and $D_L(a)=M$ holds for some residue choice $a$.",
+          "title": "Erdős Problem 278 on the maximum coverage density for prescribed moduli",
+          "value": "The finite formula determines the exact optimum from the moduli and requires both a global upper bound and a residue choice attaining it."
+        },
+        "zh": {
+          "statement": "对每个给定模数选取一个同余类，能达到的最大覆盖密度是多少？\n\n下列公式由给定模数确定一个数值。使用所有满足 $p$ 为素数、$p\\mid L$ 且 $0\\le k<v_p(L)$ 的坐标 $(p,k)$。这里 $v_p(L)$ 是 $L$ 的素因子分解中 $p$ 的指数。从无序指标对集合构成的族 $\\mathcal{R}=\\{\\varnothing\\}$ 开始。在坐标 $(p,k)$ 处，令\n$$I_{p,k}=\\{i\\in I:p^{k+1}\\mid n_i\\}.$$\n对 $I_{p,k}$ 的每个至多有 $p$ 个块的划分 $\\Pi$，记 $E(\\Pi)$ 为分属不同块的指标对的集合。把 $\\mathcal{R}$ 更新为所有 $H\\cup E(\\Pi)$ 构成的族，其中 $H$ 遍历当前的 $\\mathcal{R}$，$\\Pi$ 遍历上述划分。以任意次序在每个坐标执行一次更新。\n\n对最终得到的集合族，令\n$$\nM=\\max_{H\\in\\mathcal{R}}\\ \n\\sum_{\\substack{\\varnothing\\ne S\\subseteq I\\\\\n                 \\forall\\{i,j\\}\\in H,\\ \\{i,j\\}\\not\\subseteq S}}\n \\frac{(-1)^{|S|+1}}{\\operatorname{lcm}_{i\\in S} n_i}.\n$$\n$M$ 是否为所求的精确最大值？也就是说，是否对每种剩余数选择 $a$ 都有 $D_L(a)\\le M$，并且存在一种选择 $a$ 使得 $D_L(a)=M$？",
+          "title": "埃尔德什第 278 题：给定模数时同余类并集的最大密度",
+          "value": "由模数的素因子和指标划分计算精确最大值，同时核验该值是全局上界且由某组剩余数达到。"
+        }
+      }
+    }
+  }
 }
